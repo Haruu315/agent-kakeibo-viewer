@@ -72,7 +72,7 @@
 Node.js 20 以上（推奨：Node.js 22+）があれば追加パッケージのインストール不要で動きます。
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Haruu315/agent-kakeibo-viewer.git
 cd kakeibo-public
 npm start
 ```
