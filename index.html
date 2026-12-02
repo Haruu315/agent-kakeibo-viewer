@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<script>document.addEventListener("gesturestart",function(e){e.preventDefault()},{passive:false});document.addEventListener("dblclick",function(e){e.preventDefault()},{passive:false});document.documentElement.classList.add("js");if(navigator.standalone||matchMedia("(display-mode: standalone)").matches)document.documentElement.classList.add("standalone");</script>
+<meta name="theme-color" content="#0a0f1c">
+<title>ホーム・家計簿</title>
+<link rel="stylesheet" href="./style.css?v=mx5kmv33">
+<meta name="kakeibo-version" content="mx5kmv33">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="manifest" href="./manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="家計簿">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash-1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash-1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash-1320x2868.png">
+
+</head>
+<body>
+<div class="ios-blur-fix" aria-hidden="true"></div>
+<div class="app">
+  <header class="topbar">
+    <h1 class="topbar-title">ホーム</h1>
+    <span class="topbar-date">12/8（火）</span>
+  </header>
+  <div class="views">
+    <div class="view is-active" data-path="./index.html" data-title="ホーム" data-date="12/8（火）">
+      <div class="ptr" aria-hidden="true"><span class="ptr-spin"></span></div>
+      <main class="page">
+<h2 class="large-title">ホーム</h2>
+
+<p class="sync-line">12/2 11:36 更新・明細は カード 12/7／PayPay 12/5／Suica 12/6 まで</p>
+
+<section class="panel hero" id="schedule">
+    <div class="hero-head">
+      <p class="hero-label">12/11（金）の入金まで残るお金</p>
+      <span class="hero-days">あと3日</span>
+    </div>
+    <p class="hero-amt amt-good">¥120,100</p>
+    
+    <div class="meter"><span style="width:19.1%"></span></div>
+    <p class="hero-sub">引き落としが残高の19%</p>
+    <a class="hero-low" href="#chart" data-open-sheet="chart">
+        <span class="hero-low-label">これからの最低残高<small>12/10（木）</small></span>
+        <span class="hero-low-amt">¥120,100</span>
+      </a>
+    <div class="hero-eq">
+      <div class="eq-row"><span>銀行残高<small>12/8時点</small></span><span>¥148,500</span></div>
+      <div class="eq-row"><span>入金までの引き落とし 1件</span><span>−¥28,400</span></div>
+      <div class="list list-tight"><details class="row details-row"><summary>
+    <span class="dot dot-jcb" aria-hidden="true"></span>
+    <div class="row-main">
+      <span class="row-name">JALカード(JCB)</span>
+      <span class="row-sub">12/10</span>
+    </div>
+    <span class="chip chip-fixed">確定</span>
+    <span class="row-amt">¥28,400</span></summary><p class="row-basis">10/16〜11/15 利用分の確定請求書</p></details></div>
+      
+      
+    </div>
+    
+  </section>
+<section class="panel axes">
+    <p class="section-title">2026年12月の家計</p>
+    <div class="axes-grid">
+      <a class="axis-tile" href="./cards.html">
+    <span class="axis-tile-label"><span class="axis-no">1</span>支払額</span>
+    <span class="axis-tile-amt">¥13,600</span>
+    <span class="axis-tile-sub">カードで決済した額・5件</span>
+  </a>
+      <a class="axis-tile" href="#schedule">
+    <span class="axis-tile-label"><span class="axis-no">2</span>引落額</span>
+    <span class="axis-tile-amt">¥125,800</span>
+    <span class="axis-tile-sub">口座から出る額・4件</span>
+  </a>
+      <a class="axis-tile" href="./consumption.html">
+    <span class="axis-tile-label"><span class="axis-no">3</span>実質消費額</span>
+    <span class="axis-tile-amt">¥15,920</span>
+    <span class="axis-tile-sub">自分が使った額</span>
+  </a>
+    </div>
+  </section>
+<details class="panel details">
+    <summary>
+      <span class="section-title">12/11の入金から1/8（金）の入金までの見込み</span>
+      <span class="summary-amt amt-good">¥132,700</span>
+    </summary>
+    
+    <div class="list">
+      <div class="row"><div class="row-main"><span class="row-name">前のサイクルの残り</span></div><span class="row-amt">¥120,100</span></div>
+      <div class="row">
+    <span class="dot dot-income" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">奨学金・定期入金</span><span class="row-sub">12/11</span></div>
+    <span class="row-amt amt-pos">+¥135,000</span>
+  </div><div class="row">
+    <span class="dot dot-transfer" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">定期積立・返済振替</span><span class="row-sub">12/11</span></div>
+    <span class="row-amt ">−¥25,000</span>
+  </div><details class="row details-row"><summary>
+    <span class="dot dot-paidy" aria-hidden="true"></span>
+    <div class="row-main">
+      <span class="row-name">Paidy</span>
+      <span class="row-sub">12/27</span>
+    </div>
+    <span class="chip chip-fixed">確定</span>
+    <span class="row-amt">¥11,400</span></summary><p class="row-basis">11月分あと払い確定請求</p></details><details class="row details-row"><summary>
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main">
+      <span class="row-name">三井住友カード</span>
+      <span class="row-sub">12/28</span>
+    </div>
+    <span class="chip chip-temp">暫定</span>
+    <span class="row-amt">¥64,200</span></summary><p class="row-basis">12/26（土）が休業日のため12/28（月）に／11月利用分の速報合算（うち投信積立 ¥20,000・タブレット分割 ¥4,200 を含む）</p></details><details class="row details-row"><summary>
+    <span class="dot dot-rakuten" aria-hidden="true"></span>
+    <div class="row-main">
+      <span class="row-name">楽天カード</span>
+      <span class="row-sub">12/28</span>
+    </div>
+    <span class="chip chip-temp">暫定</span>
+    <span class="row-amt">¥21,800</span></summary><p class="row-basis">12/27（日）が休業日のため12/28（月）に／11月利用分の速報メール合算</p></details>
+    </div>
+    <p class="muted small">このうち投信積立 ¥20,000 は消費ではなく資産（NISA）に移る分。</p>
+    
+    <p class="muted small">暫定の引き落としは、これからのカード利用で増える。</p>
+  </details>
+<details class="panel details" data-sheet data-key="chart" id="chart">
+    <summary><span class="section-title">残高の推移（見込み）<small>1/15まで</small></span></summary>
+    <div class="chart-lowline"><span>期間内の最低残高<small>12/10（木）</small></span><strong>¥120,100</strong></div>
+    <div class="chart-wrap"><svg viewBox="0 0 320 170" class="chart" role="img" aria-label="銀行残高の見込み。今 ¥148,500、最後 ¥248,100">
+      <line class="chart-grid" x1="42" x2="310" y1="150.0" y2="150.0"/><text class="chart-ax" x="36" y="153.0" text-anchor="end">0</text><line class="chart-grid" x1="42" x2="310" y1="127.7" y2="127.7"/><text class="chart-ax" x="36" y="130.7" text-anchor="end">5万</text><line class="chart-grid" x1="42" x2="310" y1="105.3" y2="105.3"/><text class="chart-ax" x="36" y="108.3" text-anchor="end">10万</text><line class="chart-grid" x1="42" x2="310" y1="83.0" y2="83.0"/><text class="chart-ax" x="36" y="86.0" text-anchor="end">15万</text><line class="chart-grid" x1="42" x2="310" y1="60.7" y2="60.7"/><text class="chart-ax" x="36" y="63.7" text-anchor="end">20万</text><line class="chart-grid" x1="42" x2="310" y1="38.3" y2="38.3"/><text class="chart-ax" x="36" y="41.3" text-anchor="end">25万</text><line class="chart-grid" x1="42" x2="310" y1="16.0" y2="16.0"/><text class="chart-ax" x="36" y="19.0" text-anchor="end">30万</text><rect class="chart-band" x="42" y="141.1" width="268" height="8.9"/><path class="chart-area" d="M42.0 83.7 H56.1 V96.4 H63.2 V47.2 H176.0 V52.3 H183.1 V90.7 H260.6 V30.4 H288.8 V39.2 H310.0 V150.0 H42.0 Z"/><line class="chart-income" x1="63.2" x2="63.2" y1="16" y2="150"/><path class="chart-line" d="M42.0 83.7 H56.1 V96.4 H63.2 V47.2 H176.0 V52.3 H183.1 V90.7 H260.6 V30.4 H288.8 V39.2 H310.0"/><circle class="chart-dot" cx="56.1" cy="96.4" r="3.2"><title>12/10 JALnavi −¥28,400 → 残高 ¥120,100</title></circle><circle class="chart-dot" cx="63.2" cy="47.2" r="3.2"><title>12/11 奨学金・定期入金 +¥135,000／定期積立・返済振替 −¥25,000 → 残高 ¥230,100</title></circle><circle class="chart-dot" cx="176.0" cy="52.3" r="3.2"><title>12/27 Paidy −¥11,400 → 残高 ¥218,700</title></circle><circle class="chart-dot" cx="183.1" cy="90.7" r="3.2"><title>12/28 三井住友 −¥64,200／楽天 −¥21,800 → 残高 ¥132,700</title></circle><circle class="chart-dot" cx="260.6" cy="30.4" r="3.2"><title>1/8 奨学金・定期入金 +¥135,000 → 残高 ¥267,700</title></circle><circle class="chart-dot" cx="288.8" cy="39.2" r="3.2"><title>1/12 JALnavi −¥19,600 → 残高 ¥248,100</title></circle><circle class="chart-low" cx="56.1" cy="96.4" r="5"/><text class="chart-ax" x="42.0" y="166">12/8</text><text class="chart-ax" x="310.0" y="166" text-anchor="end">1/15</text>
+    </svg></div>
+    <p class="chart-legend"><span class="chart-legend-band"></span>残高¥20,000以下（警戒ライン）・指でなぞるとその日の内容</p>
+    <div class="list"><div class="row"><div class="row-main"><span class="row-name">12/10</span><span class="row-sub">JALnavi −¥28,400</span></div><span class="row-amt">¥120,100</span></div><div class="row"><div class="row-main"><span class="row-name">12/11</span><span class="row-sub">奨学金・定期入金 +¥135,000・定期積立・返済振替 −¥25,000</span></div><span class="row-amt">¥230,100</span></div><div class="row"><div class="row-main"><span class="row-name">12/27</span><span class="row-sub">Paidy −¥11,400</span></div><span class="row-amt">¥218,700</span></div><div class="row"><div class="row-main"><span class="row-name">12/28</span><span class="row-sub">三井住友 −¥64,200・楽天 −¥21,800</span></div><span class="row-amt">¥132,700</span></div><div class="row"><div class="row-main"><span class="row-name">1/8</span><span class="row-sub">奨学金・定期入金 +¥135,000</span></div><span class="row-amt">¥267,700</span></div><div class="row"><div class="row-main"><span class="row-name">1/12</span><span class="row-sub">JALnavi −¥19,600</span></div><span class="row-amt">¥248,100</span></div></div>
+  </details>
+
+<section class="panel">
+    <p class="section-title">最近の利用</p>
+    <div class="list"><div class="row">
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">ドラッグストア南口</span><span class="row-sub">12/7・三井住友</span></div>
+    <span class="row-amt">¥1,420</span>
+  </div><div class="row">
+    <span class="dot dot-jcb" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">ブックストア駅前</span><span class="row-sub">12/6・JALnavi</span></div>
+    <span class="row-amt">¥1,980</span>
+  </div><div class="row">
+    <span class="dot dot-rakuten" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">家電量販店オンライン</span><span class="row-sub">12/5・楽天</span></div>
+    <span class="row-amt">¥5,400</span>
+  </div><div class="row">
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">スーパーマーケット中央</span><span class="row-sub">12/3・三井住友</span></div>
+    <span class="row-amt">¥3,680</span>
+  </div><div class="row">
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">定食屋ひまわり</span><span class="row-sub">12/1・三井住友</span></div>
+    <span class="row-amt">¥1,120</span>
+  </div><div class="row">
+    <span class="dot dot-rakuten" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">アパレルショップ西口</span><span class="row-sub">11/29・楽天</span></div>
+    <span class="row-amt">¥6,800</span>
+  </div><div class="row">
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">スーパーマーケット中央</span><span class="row-sub">11/27・三井住友</span></div>
+    <span class="row-amt">¥4,150</span>
+  </div><div class="row">
+    <span class="dot dot-jcb" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">コーヒーロースタリー</span><span class="row-sub">11/25・JALnavi</span></div>
+    <span class="row-amt">¥890</span>
+  </div><div class="row">
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">モバイルSuica チャージ</span><span class="row-sub">11/24・三井住友</span></div>
+    <span class="row-amt">¥3,000</span>
+  </div><div class="row">
+    <span class="dot dot-smbc" aria-hidden="true"></span>
+    <div class="row-main"><span class="row-name">居酒屋さくら</span><span class="row-sub">11/22・三井住友</span></div>
+    <span class="row-amt">¥12,000</span>
+  </div></div>
+  </section>
+<details class="panel details" data-sheet>
+    <summary><span class="section-title">計算の前提<small>3件</small></span></summary>
+    <ul class="notes-list"><li>これは公開デモ用の架空データです（基準日：2026-12-08）。</li><li>消費額は「1つの経路につき持ち主は1つ」の原則で集計し、Suicaチャージ・投信積立・割り勘の他人分を除外しています。</li><li>カード引き落とし日が土日祝にあたる場合は翌営業日へ、定期入金日が土日祝にあたる場合は前営業日へ自動調整します。</li></ul>
+  </details>
+
+      </main>
+    </div>
+  </div>
+  <span class="nav-scroll-edge" aria-hidden="true"></span>
+  <nav class="bottomnav" aria-label="画面の切り替え"><span class="nav-material" aria-hidden="true"></span><a class="nav-item is-active" href="./index.html" data-tab="./index.html" aria-current="page"><svg class="nav-icon nav-icon-line" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg><svg class="nav-icon nav-icon-solid" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 3.2 3.4 11.2V20a1.8 1.8 0 0 0 1.8 1.8h13.6a1.8 1.8 0 0 0 1.8-1.8v-8.8Zm-2.4 18.6v-5.7h4.8v5.7Z"/></svg><span>ホーム</span></a><a class="nav-item" href="./calendar.html" data-tab="./calendar.html"><svg class="nav-icon nav-icon-line" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M8 3.5v4M16 3.5v4M3.5 10.5h17"/></svg><svg class="nav-icon nav-icon-solid" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5.5 5h13A2.5 2.5 0 0 1 21 7.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-11A2.5 2.5 0 0 1 5.5 5ZM3 9.7v1.5h18V9.7Z"/><path d="M8 3v3.6M16 3v3.6" stroke-width="2"/></svg><span>カレンダー</span></a><a class="nav-item" href="./cards.html" data-tab="./cards.html"><svg class="nav-icon nav-icon-line" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.2"/><path d="M3 10.3h18M7.2 15h3.4"/></svg><svg class="nav-icon nav-icon-solid" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5.2 5.4h13.6A2.2 2.2 0 0 1 21 7.6v9.8a2.2 2.2 0 0 1-2.2 2.2H5.2A2.2 2.2 0 0 1 3 17.4V7.6a2.2 2.2 0 0 1 2.2-2.2ZM3 9.3v1.9h18V9.3Zm3.8 5v1.5h4.4v-1.5Z"/></svg><span>カード利用</span></a><a class="nav-item" href="./consumption.html" data-tab="./consumption.html"><svg class="nav-icon nav-icon-line" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><svg class="nav-icon nav-icon-solid" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 6h11.5M8.5 12h11.5M8.5 18h11.5" stroke-width="2.3"/><circle cx="4.3" cy="6" r="1.5" fill="currentColor" stroke="none"/><circle cx="4.3" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="4.3" cy="18" r="1.5" fill="currentColor" stroke="none"/></svg><span>消費額</span></a><a class="nav-item" href="./subscriptions.html" data-tab="./subscriptions.html"><svg class="nav-icon nav-icon-line" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3.5 20.5 7 17 10.5"/><path d="M4 11.5V10a3 3 0 0 1 3-3h13.5"/><path d="M7 20.5 3.5 17 7 13.5"/><path d="M20 12.5V14a3 3 0 0 1-3 3H3.5"/></svg><svg class="nav-icon nav-icon-solid" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g stroke-width="2.3"><path d="M17 3.5 20.5 7 17 10.5"/><path d="M4 11.5V10a3 3 0 0 1 3-3h13.5"/><path d="M7 20.5 3.5 17 7 13.5"/><path d="M20 12.5V14a3 3 0 0 1-3 3H3.5"/></g></svg><span>サブスク</span></a></nav>
+</div>
+<div class="sheet-backdrop" hidden></div>
+<section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+  <div class="sheet-grab" aria-hidden="true"></div>
+  <header class="sheet-head"><h2 id="sheet-title" class="sheet-title"></h2><button type="button" class="sheet-close">閉じる</button></header>
+  <div class="sheet-body"></div>
+</section>
+<p class="toast" role="status" hidden></p>
+<script src="./app.js?v=mx5kmv33" defer></script>
+</body>
+</html>
