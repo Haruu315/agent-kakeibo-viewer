@@ -10,7 +10,16 @@
 | **データ運用** | AIエージェント | メール・家計簿サービス・CSV から明細を集め、照合・重複排除・引き落とし予測を行って JSON を更新する |
 | **閲覧ビューア** | このアプリ | JSON / CSV を読み込み、入金サイクル・残高推移・日次消費カレンダー・サブスクをモバイル最適化 UI で表示する |
 
-> このリポジトリには架空の人物の数か月分を生成するスクリプト（`scripts/make-demo-data.js`）と生成済みデモデータ（`demo/`）を同梱しています。`npm start` だけですぐに全画面を体験できます。
+## オンラインデモ
+
+インストール不要で、架空のデモデータ（`demo/`）を使った5画面をブラウザからそのまま試せます。
+
+**[デモを開く（GitHub Pages）](https://haruu315.github.io/agent-kakeibo-viewer/)**
+
+> **静的デモ版の制約**（GitHub Pages 配信向け）：
+> - カレンダー画面は基準月（2026年12月）のみ表示されます（日付タップによる日別明細の切り替えは動作しますが、サーバー依存の `?m=` 月送り／過去月スワイプは無効化しています）。
+> - GitHub Pages の同一オリジン上でのスコープ競合を避けるため、オフライン起動用 Service Worker（`sw.js`）は静的版に含めていません。
+> - 引っ張り更新は静的に書き出されたスナップショットの再取得となります。月送りを含む全機能を試す場合は、下記の手順でローカルの `npm start` を実行してください。
 
 ---
 
@@ -73,18 +82,19 @@ Node.js 20 以上（推奨：Node.js 22+）があれば追加パッケージの�
 
 ```bash
 git clone https://github.com/Haruu315/agent-kakeibo-viewer.git
-cd kakeibo-public
+cd agent-kakeibo-viewer
 npm start
 ```
 
-起動後、ブラウザで `http://127.0.0.1:3475` を開くと同梱のデモデータ（`demo/`）で全画面が表示されます。
+起動後、ブラウザで `http://127.0.0.1:3476` を開くと同梱のデモデータ（`demo/`）で全画面が表示されます。
 
 ### コマンド一覧
 
 ```bash
-npm start     # サーバー起動（既定ポート 3475、既定データは ./demo）
-npm test      # デモフィクスチャによる集計ルール・営業日調整・全ルート検証テスト
-npm run demo  # scripts/make-demo-data.js を実行して demo/ 配下を再生成
+npm start              # サーバー起動（既定ポート 3476、既定データは ./demo）
+npm test               # デモフィクスチャによる集計ルール・営業日調整・全ルート検証テスト
+npm run demo           # scripts/make-demo-data.js を実行して demo/ 配下を再生成
+npm run export:static  # GitHub Pages 向けの静的デモ一式を dist-pages/ へ書き出し
 ```
 
 ### 自分のデータ（実データ）で使う場合
@@ -92,7 +102,7 @@ npm run demo  # scripts/make-demo-data.js を実行して demo/ 配下を再生�
 任意のディレクトリに `data.json` 等を置き、環境変数 `KAKEIBO_DATA_DIR` を指定して起動します。
 
 ```bash
-KAKEIBO_DATA_DIR=/path/to/your-kakeibo-data PORT=3475 npm start
+KAKEIBO_DATA_DIR=/path/to/your-kakeibo-data PORT=3476 npm start
 ```
 
 データディレクトリ内のファイル配置（`data.json` 以外は任意、存在するファイルだけ自動反映）：
@@ -135,7 +145,9 @@ KAKEIBO_DATA_DIR=/path/to/your-kakeibo-data PORT=3475 npm start
 │   ├── layout.js              # PWA 共通シェル・下部タブ HTML
 │   └── pages.js               # 5画面の HTML レンダリング
 ├── public/                    # フロントエンド（app.js / style.css / sw.js / manifest.json / アイコン）
-├── scripts/make-demo-data.js  # 架空デモデータ生成スクリプト
+├── scripts/
+│   ├── make-demo-data.js      # 架空デモデータ生成スクリプト
+│   └── export-static.js       # GitHub Pages 向け静的デモ書き出し（dist-pages/）
 ├── demo/                      # 生成済みデモデータ一式
 └── test/consumption.test.js   # フィクスチャ検証テスト
 ```

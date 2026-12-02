@@ -78,6 +78,6 @@ export function createHandler({ dataRoot = DATA_ROOT, today: fixedToday = null }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const PORT = Number(process.env.PORT ?? 3475);
+  const PORT = Number(process.env.PORT ?? 3476);
   http.createServer(createHandler()).listen(PORT, () => console.log(`kakeibo listening on http://127.0.0.1:${PORT} (data: ${DATA_ROOT})`));
 }
