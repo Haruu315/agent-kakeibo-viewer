@@ -1,0 +1,119 @@
+{
+  "updated_at": "2026-12-08",
+  "items": [
+    {
+      "key": "ai-plus",
+      "name": "AIアシスタント Plus",
+      "amount": 3000,
+      "cycle": "monthly",
+      "when": "毎月10日頃",
+      "card": "三井住友カード",
+      "note": "領収書メールから補完",
+      "merchant_patterns": [
+        "AI ASSISTANT"
+      ]
+    },
+    {
+      "key": "code-assist",
+      "name": "コード補完ツール",
+      "amount": 1500,
+      "cycle": "monthly",
+      "when": "毎月14日頃",
+      "card": "三井住友カード",
+      "note": "開発環境",
+      "merchant_patterns": [
+        "CODE ASSIST"
+      ]
+    },
+    {
+      "key": "video-std",
+      "name": "動画配信スタンダード",
+      "amount": 1490,
+      "cycle": "monthly",
+      "when": "毎月22日頃",
+      "card": "楽天カード",
+      "note": "月額プラン",
+      "merchant_patterns": [
+        "VIDEO STREAM"
+      ]
+    },
+    {
+      "key": "cloud-2tb",
+      "name": "クラウドストレージ 2TB",
+      "amount": 1300,
+      "cycle": "monthly",
+      "when": "毎月20日頃",
+      "card": "楽天カード",
+      "note": "バックアップ用",
+      "merchant_patterns": [
+        "CLOUD STORAGE"
+      ]
+    },
+    {
+      "key": "music-stream",
+      "name": "音楽ストリーミング",
+      "amount": 1080,
+      "cycle": "monthly",
+      "when": "毎月25日頃",
+      "card": "JALカード(JCB)",
+      "note": "個人プラン",
+      "merchant_patterns": [
+        "MUSIC STREAM"
+      ]
+    },
+    {
+      "key": "news-daily",
+      "name": "デジタル新聞購読",
+      "amount": 980,
+      "cycle": "monthly",
+      "when": "毎月1日頃",
+      "card": "三井住友カード",
+      "note": "電子版",
+      "merchant_patterns": [
+        "NEWS DAILY"
+      ]
+    }
+  ],
+  "charges": [
+    {
+      "date": "2026-11-18",
+      "month": "2026-11",
+      "key": "ai-plus",
+      "merchant": "AIアシスタント Plus",
+      "amount": 3000,
+      "card": "三井住友カード",
+      "source": "receipt",
+      "provisional": false
+    },
+    {
+      "date": "2026-11-20",
+      "month": "2026-11",
+      "key": "cloud-2tb",
+      "merchant": "クラウドストレージ 2TB",
+      "amount": 1300,
+      "card": "楽天カード",
+      "source": "receipt",
+      "provisional": false
+    },
+    {
+      "date": "2026-11-25",
+      "month": "2026-11",
+      "key": "music-stream",
+      "merchant": "音楽ストリーミング",
+      "amount": 1080,
+      "card": "JALカード(JCB)",
+      "source": "receipt",
+      "provisional": true
+    },
+    {
+      "date": "2026-12-01",
+      "month": "2026-12",
+      "key": "news-daily",
+      "merchant": "デジタル新聞購読",
+      "amount": 980,
+      "card": "三井住友カード",
+      "source": "receipt",
+      "provisional": false
+    }
+  ]
+}

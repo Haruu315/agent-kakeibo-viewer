@@ -1,0 +1,12 @@
+{
+  "name": "kakeibo-public",
+  "version": "1.0.0",
+  "description": "AIエージェント前提の閲覧専用家計簿Webアプリ",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "demo": "node scripts/make-demo-data.js"
+  }
+}

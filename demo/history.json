@@ -1,0 +1,185 @@
+{
+  "coverage": "2026-09〜2026-11",
+  "generated_at": "2026-12-08",
+  "months": [
+    {
+      "month": "2026-11",
+      "usage_by_method": [
+        {
+          "method": "三井住友カード",
+          "usage_count": 12,
+          "usage_total": 64200,
+          "usage_basis": "速報メール合算＋投信積立"
+        },
+        {
+          "method": "楽天カード",
+          "usage_count": 6,
+          "usage_total": 21800,
+          "usage_basis": "速報メール合算"
+        },
+        {
+          "method": "JALカード(JCB)",
+          "usage_count": 3,
+          "usage_total": 12000,
+          "usage_basis": "11/1〜11/30 利用集計"
+        },
+        {
+          "method": "Paidy",
+          "usage_count": 2,
+          "usage_total": 11400,
+          "usage_basis": "11月利用確定分"
+        }
+      ],
+      "bills": [
+        {
+          "method": "三井住友カード",
+          "amount": 64200,
+          "withdraw_date": "2026-12-28",
+          "status": "暫定（速報合算）",
+          "basis": "12/26が土曜のため翌営業日12/28引落予定"
+        },
+        {
+          "method": "楽天カード",
+          "amount": 21800,
+          "withdraw_date": "2026-12-28",
+          "status": "暫定（速報合算）",
+          "basis": "12/27が日曜のため翌営業日12/28引落予定"
+        },
+        {
+          "method": "JALカード(JCB)",
+          "amount": 28400,
+          "withdraw_date": "2026-12-10",
+          "status": "確定",
+          "basis": "10/16〜11/15 利用分の確定請求書"
+        },
+        {
+          "method": "Paidy",
+          "amount": 11400,
+          "withdraw_date": "2026-12-27",
+          "status": "確定",
+          "basis": "11月分あと払い確定請求"
+        }
+      ]
+    },
+    {
+      "month": "2026-10",
+      "usage_by_method": [
+        {
+          "method": "三井住友カード",
+          "usage_count": 11,
+          "usage_total": 58900,
+          "usage_basis": "確定請求書"
+        },
+        {
+          "method": "JALカード(JCB)",
+          "usage_count": 6,
+          "usage_total": 28400,
+          "usage_basis": "確定請求書"
+        },
+        {
+          "method": "楽天カード",
+          "usage_count": 7,
+          "usage_total": 23400,
+          "usage_confirmed_count": 6,
+          "usage_confirmed_total": 21600,
+          "usage_basis": "確定版メール"
+        },
+        {
+          "method": "Paidy",
+          "usage_count": 2,
+          "usage_total": 9600,
+          "usage_basis": "10月利用確定分"
+        }
+      ],
+      "bills": [
+        {
+          "method": "三井住友カード",
+          "amount": 58900,
+          "withdraw_date": "2026-11-26",
+          "status": "確定",
+          "basis": "10月利用分の確定請求書"
+        },
+        {
+          "method": "JALカード(JCB)",
+          "amount": 28400,
+          "withdraw_date": "2026-11-10",
+          "status": "確定",
+          "basis": "9/16〜10/15 利用分の確定請求書"
+        },
+        {
+          "method": "楽天カード",
+          "amount": 21600,
+          "withdraw_date": "2026-11-27",
+          "status": "確定",
+          "basis": "10月利用分の確定請求書"
+        },
+        {
+          "method": "Paidy",
+          "amount": 9600,
+          "withdraw_date": "2026-11-27",
+          "status": "確定",
+          "basis": "10月分あと払い確定請求"
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "usage_by_method": [
+        {
+          "method": "三井住友カード",
+          "usage_count": 10,
+          "usage_total": 52400,
+          "usage_basis": "確定請求書"
+        },
+        {
+          "method": "JALカード(JCB)",
+          "usage_count": 4,
+          "usage_total": 18600,
+          "usage_basis": "確定請求書"
+        },
+        {
+          "method": "楽天カード",
+          "usage_count": 5,
+          "usage_total": 19400,
+          "usage_basis": "確定請求書"
+        },
+        {
+          "method": "Paidy",
+          "usage_count": 2,
+          "usage_total": 7800,
+          "usage_basis": "9月利用確定分"
+        }
+      ],
+      "bills": [
+        {
+          "method": "三井住友カード",
+          "amount": 52400,
+          "withdraw_date": "2026-10-26",
+          "status": "確定",
+          "basis": "9月利用分の確定請求書"
+        },
+        {
+          "method": "JALカード(JCB)",
+          "amount": 18600,
+          "withdraw_date": "2026-10-13",
+          "status": "確定",
+          "basis": "10/10が土曜・10/12がスポーツの日のため10/13引落"
+        },
+        {
+          "method": "楽天カード",
+          "amount": 19400,
+          "withdraw_date": "2026-10-27",
+          "status": "確定",
+          "basis": "9月利用分の確定請求書"
+        },
+        {
+          "method": "Paidy",
+          "amount": 7800,
+          "withdraw_date": "2026-10-27",
+          "status": "確定",
+          "basis": "9月分あと払い確定請求"
+        }
+      ]
+    }
+  ]
+}
